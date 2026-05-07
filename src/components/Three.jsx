@@ -5,7 +5,7 @@ import { Stats, OrbitControls, Environment, useGLTF, Clone, Html, ContactShadows
 import { useControls } from 'leva';
 
 const Models = [
-  { title: 'LONCHEMUR.glb', url: './LONCHEMUR.glb', miEscala: 1.1, miPosicion: 4 },
+  { title: 'L', url: './L.glb', miEscala: 1.1, miPosicion: 4 },
   // { title: 'C4', url: './C4.glb', miEscala: 1.1, miPosicion: 4 }
   // { title: '5KG', url: './5KG.glb', miEscala: 1.1, miPosicion: 4 },
   // { title: '6KG', url: './6KG.glb', miEscala: 1.1, miPosicion: 4 },
